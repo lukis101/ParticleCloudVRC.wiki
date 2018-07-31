@@ -1,6 +1,6 @@
 To have a different particle amount:
 * In animation activate the appropriate*(1) mesh object of the 3 included.
-* Resize both render textures*(2).
+* Resize*(2) both render textures named _"PCloud_buff"_.
 * Set _"Mesh divisions"_ property in _mat_PCloud_mesh_ material to match with the used mesh size.
 
  _*(1)_ The _8x8_ mesh can be used with render textures up to `1024x512` giving _512²≈**262k**_ particles. For higher amounts use _16x16_ (which maxes out at _1024²≈**1M**_ particles) 
